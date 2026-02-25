@@ -257,7 +257,7 @@ class DetailsPage extends StatefulWidget {
 
 class _DetailsPageState extends State<DetailsPage> {
   bool _switchValue = false;
-  double _sliderValue = 0.0;
+  double _sliderValue = 1.0;
 
   @override
   Widget build(BuildContext context) {
@@ -298,9 +298,9 @@ class _DetailsPageState extends State<DetailsPage> {
             Slider(
               key: const Key('value_slider'),
               value: _sliderValue,
-              min: 0,
-              max: 100,
-              divisions: 20,
+              min: 1,
+              max: 10,
+              divisions: 9,
               label: _sliderValue.toStringAsFixed(1),
               onChanged: (value) {
                 setState(() {
